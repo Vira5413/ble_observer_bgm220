@@ -1,0 +1,24 @@
+# Build output (Simplicity Studio / GNU ARM)
+GNU ARM v*/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.s37
+*.map
+*.axf
+
+# SDK is linked from the Simplicity Studio install, not part of this project
+simplicity_sdk_*/
+
+# IDE caches / per-user state
+.pdm/
+.projectlinkstore
+*.launch
+.metadata/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store

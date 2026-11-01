@@ -1,0 +1,65 @@
+# Silicon Labs Project Configuration Tools: slcp, v0, Component selection file.
+project_name: bt_soc_energy_harvesting_application_observer
+label: bt_soc_energy_harvesting_application_observer
+description: |
+  This example implements an Observer device for Bluetooth Energy Harvesting examples. It scans and analyzes advertisement packets from Energy Harvesting switch/sensor devices, providing sender information via UART.
+category: Energy Harvesting
+filter:
+- name: Device Type
+  value: [SoC]
+- name: Project Difficulty
+  value: [Advanced]
+- name: Wireless Technology
+  value: [Bluetooth]
+package: Bluetooth
+quality: experimental
+readme:
+- {path: README.md}
+- {path: README.md}
+source:
+- {path: app.c}
+include:
+- path: .
+  file_list:
+  - {path: app.h}
+sdk: {id: simplicity_sdk, version: 2025.6.3}
+toolchain_settings: []
+component:
+- {id: BGM220PC22HNA}
+- {id: app_assert}
+- {id: app_log}
+- {id: bluetooth_feature_connection}
+- {id: bluetooth_feature_connection_role_central}
+- {id: bluetooth_feature_gatt}
+- {id: bluetooth_feature_legacy_scanner}
+- {id: bluetooth_feature_nvm}
+- {id: bluetooth_feature_power_control}
+- {id: bluetooth_feature_system}
+- {id: bluetooth_stack}
+- {id: brd4314a}
+- {id: bt_post_build}
+- {id: clock_manager}
+- {id: device_init}
+- {id: iostream_retarget_stdio}
+- instance: [vcom]
+  id: iostream_usart
+- {id: mpu}
+- {id: rail_util_pti}
+- instance: [led0]
+  id: simple_led
+- {id: sl_main}
+- {id: sleeptimer}
+other_file:
+- {path: image/create_project.png}
+- {path: image/overview.png}
+- {path: image/runtime.png}
+- {path: image/log.png}
+configuration:
+- {name: SL_STACK_SIZE, value: '2752'}
+- condition: [psa_crypto]
+  name: SL_PSA_KEY_USER_SLOT_COUNT
+  value: '0'
+ui_hints:
+  highlight:
+  - {path: README.md, focus: true}
+
