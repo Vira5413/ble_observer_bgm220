@@ -22,3 +22,6 @@ simplicity_sdk_*/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Secret AES key – never commit
+secret_key.h

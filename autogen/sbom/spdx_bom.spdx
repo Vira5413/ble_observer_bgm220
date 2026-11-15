@@ -13,7 +13,7 @@ DocumentNamespace: https://silabs.com
 
 ## Creation Information
 Creator: Organization: Silicon Laboratories, Inc.
-Created: 2026-10-06T21:30:39Z
+Created: 2026-11-09T23:47:46Z
 ## Relationships
 Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-simplicity_sdk-2025.6.3
 
@@ -175,6 +175,8 @@ Relationship: SPDXRef-simplicity_sdk-2025.6.3 CONTAINS SPDXRef-simplicity_sdk-20
 Relationship: SPDXRef-simplicity_sdk-2025.6.3 CONTAINS SPDXRef-simplicity_sdk-2025.6.3-sl_main_process_action
 Relationship: SPDXRef-simplicity_sdk-2025.6.3 CONTAINS SPDXRef-simplicity_sdk-2025.6.3-BGM220PC22HNA_config
 Relationship: SPDXRef-simplicity_sdk-2025.6.3 CONTAINS SPDXRef-simplicity_sdk-2025.6.3-gpio
+Relationship: SPDXRef-simplicity_sdk-2025.6.3 CONTAINS SPDXRef-simplicity_sdk-2025.6.3-psa_crypto_ccm
+Relationship: SPDXRef-simplicity_sdk-2025.6.3 CONTAINS SPDXRef-simplicity_sdk-2025.6.3-psa_crypto_aes
 
 ## Package Information
 PackageName: BGM220PC22HNA
@@ -1965,3 +1967,53 @@ PackageSupplier: Organization: Silicon Laboratories, Inc.
 PackageLicenseConcluded: Zlib
 ## Relationships
 Relationship: SPDXRef-simplicity_sdk-2025.6.3-gpio CONTAINED_BY SPDXRef-simplicity_sdk-2025.6.3
+
+## Package Information
+PackageName: CCM Mode
+SPDXID: SPDXRef-simplicity_sdk-2025.6.3-psa_crypto_ccm
+PackageVersion: 2025.6.3
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageSupplier: Organization: Silicon Laboratories, Inc.
+PackageLicenseConcluded: Apache-2.0
+## Relationships
+Relationship: SPDXRef-simplicity_sdk-2025.6.3-psa_crypto_ccm CONTAINED_BY SPDXRef-simplicity_sdk-2025.6.3
+Relationship: SPDXRef-simplicity_sdk-2025.6.3-psa_crypto_ccm ANCESTOR_OF SPDXRef-psa_crypto_ccm-v3.6.2
+
+## Package Information
+PackageName: Mbed TLS
+SPDXID: SPDXRef-psa_crypto_ccm-v3.6.2
+PackageVersion: v3.6.2
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageSupplier: Organization: Trusted Firmware
+PackageOriginator: Organization: NOASSERTION
+PackageHomePage: https://github.com/Mbed-TLS/mbedtls.git
+PackageComment: <text>Mbed TLS is a C library implementing the PSA Cryptography API, cryptographic primitives, X.509 certificate manipulation and the SSL/TLS and DTLS protocols</text>
+## Relationships
+Relationship: SPDXRef-psa_crypto_ccm-v3.6.2 DESCENDANT_OF SPDXRef-simplicity_sdk-2025.6.3-psa_crypto_ccm
+
+## Package Information
+PackageName: AES Block Cipher
+SPDXID: SPDXRef-simplicity_sdk-2025.6.3-psa_crypto_aes
+PackageVersion: 2025.6.3
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageSupplier: Organization: Silicon Laboratories, Inc.
+PackageLicenseConcluded: Apache-2.0
+## Relationships
+Relationship: SPDXRef-simplicity_sdk-2025.6.3-psa_crypto_aes CONTAINED_BY SPDXRef-simplicity_sdk-2025.6.3
+Relationship: SPDXRef-simplicity_sdk-2025.6.3-psa_crypto_aes ANCESTOR_OF SPDXRef-psa_crypto_aes-v3.6.2
+
+## Package Information
+PackageName: Mbed TLS
+SPDXID: SPDXRef-psa_crypto_aes-v3.6.2
+PackageVersion: v3.6.2
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageSupplier: Organization: Trusted Firmware
+PackageOriginator: Organization: NOASSERTION
+PackageHomePage: https://github.com/Mbed-TLS/mbedtls.git
+PackageComment: <text>Mbed TLS is a C library implementing the PSA Cryptography API, cryptographic primitives, X.509 certificate manipulation and the SSL/TLS and DTLS protocols</text>
+## Relationships
+Relationship: SPDXRef-psa_crypto_aes-v3.6.2 DESCENDANT_OF SPDXRef-simplicity_sdk-2025.6.3-psa_crypto_aes

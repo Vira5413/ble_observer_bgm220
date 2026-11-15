@@ -44,6 +44,7 @@ component:
 - instance: [vcom]
   id: iostream_usart
 - {id: mpu}
+- {id: psa_crypto_ccm}
 - {id: rail_util_pti}
 - instance: [led0]
   id: simple_led
